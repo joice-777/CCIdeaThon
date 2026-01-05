@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resident Dashboard</title>
+  <link rel="stylesheet" href="CCdashboard.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h2 class="logo">CareConnect</h2>
+
+  <div class="nav-right">
+    <!-- Language -->
+    <select id="languageSelect" class="language-select">
+      <option value="en">English</option>
+      <option value="hi">हिन्दी</option>
+      <option value="te">తెలుగు</option>
+    </select>
+
+    <!-- Username -->
+    <span id="usernameText"></span>
+
+    <!-- Profile -->
+    <div class="profile-wrapper">
+      <div class="profile-icon" id="profileBtn">👤</div>
+
+      <div class="profile-dropdown" id="profileDropdown">
+        <div onclick="updateProfile()" data-key="updateProfile"></div>
+        <div onclick="logout()" data-key="logout"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ROLE -->
+<section class="role-section">
+  <h2 data-key="role"></h2>
+</section>
+
+<!-- DASHBOARD -->
+<section class="dashboard-grid">
+
+  <div class="dashboard-card">
+    <div class="icon">🚨</div>
+    <p data-key="reportIncident"></p>
+  </div>
+
+  <div class="dashboard-card">
+    <div class="icon">🧾</div>
+    <p data-key="reportCivic"></p>
+  </div>
+
+  <div class="dashboard-card">
+    <div class="icon">🔔</div>
+    <p data-key="viewAlerts"></p>
+  </div>
+
+  <div class="dashboard-card">
+    <div class="icon">📊</div>
+    <p data-key="communityPolls"></p>
+  </div>
+
+  <div class="dashboard-card center-card">
+    <div class="icon">📍</div>
+    <p data-key="trackReports"></p>
+  </div>
+
+</section>
+
+<script src="CCdashboard.js"></script>
+</body>
+</html>

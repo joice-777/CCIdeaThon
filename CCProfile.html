@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Update Profile</title>
+  <link rel="stylesheet" href="CCProfile.css" />
+</head>
+<body>
+
+  <div class="profile-container">
+    <h2>Update Profile</h2>
+
+    <form id="updateForm">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="email" disabled />
+      <input type="text" id="phone" placeholder="Phone Number" required />
+      <input type="text" id="role" disabled />
+
+      <button type="submit">Update</button>
+      <button type="button" class="cancel" onclick="goBack()">Cancel</button>
+    </form>
+  </div>
+
+  <script src="CCProfile.js"></script>
+</body>
+</html>

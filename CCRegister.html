@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Community Safety & Engagement - Register</title>
+  <link rel="stylesheet" href="CCRegister.css" />
+</head>
+<body>
+
+  <div class="register-container">
+    <h2>Smart Community Platform</h2>
+
+    <form id="registerForm">
+      <h3>Create Account</h3>
+
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="text" id="phone" placeholder="Phone Number" required />
+
+      <select id="role" required>
+        <option value="">Select Role</option>
+        <option value="resident">Resident</option>
+        <option value="volunteer">Volunteer</option>
+        <option value="admin">Admin</option>
+      </select>
+
+      <input type="password" id="password" placeholder="Password" required />
+      <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+
+      <button type="submit">Register</button>
+
+      <p class="login-link">
+        Already have an account?
+        <a href="CClogin.html">Login</a>
+      </p>
+    </form>
+  </div>
+
+  <script src="CCRegister.js"></script>
+</body>
+</html>
